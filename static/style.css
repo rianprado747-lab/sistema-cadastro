@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Wallpoet&display=swap');
+/*reset basico para zerar as margens e padding do navegador*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/*Centralizando a caixa de cadastro*/
+body{
+    background-image: linear-gradient(45deg,black, rgb(175, 61, 8));
+    display: flex;/*Usando flexbox para centralizar o conteúdo*/
+    justify-content: center;/*Centralizando horizontalmente*/
+    align-items: center;/*Centralizando verticalmente*/
+    min-height: 100vh;/*Garantindo que a altura mínima seja a altura da tela*/
+    font-family: 'Wallpoet', cursive;
+}
+
+/*estilo da caixa de cadastro*/
+.cadastro-container{
+    background-color: #00000094;
+    padding: 50px ;
+    border-radius: 70px ;
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.514);
+    width:400px;
+    height: 500px;
+    
+}
+
+/*estilo do título*/
+.cadastro-container h2{
+    margin-bottom: 20px;
+    color: #ffffff;
+    font-size: 24px;
+    text-align: center;
+}
+
+.cadastro-container p{
+    margin-bottom: 24px;
+    font-size: 14px;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* espaçamento entre os campos do formulário */
+.grupo-campo{
+    margin-bottom: 25px;
+}
+
+.grupo-campo label{
+    display: block;/*Fazendo o label ocupar toda a linha para facilitar a leitura*/
+    margin-bottom: 6px;/*Espaçamento entre o label e o campo de input*/
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;/*Deixando o texto do label um pouco mais destacado*/
+}
+
+/*estilo das caixas de entrada de texto*/
+
+.grupo-campo input{
+    background-color: #ffffff;
+    width: 100%;
+    padding: 10px 14px; 
+    border: 1px solid #ccc;
+    border-radius: 40px 20px;
+    font-size: 14px;
+    outline: none;/*Removendo a borda de foco padrão do navegador*/
+    transition: 0.2s, border-color 0.3s ease /*Adicionando uma transição suave para a mudança de cor da borda*/  
+    
+}
+
+/*efeito red  quando digitarr no campo de input*/
+.grupo-campo input:focus{
+    border-color: #db3434;
+}
+
+/*estilo do botão de cadastro*/
+.btn-cadastrar{
+    width: 100%;
+    background-color: #7e0505;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 12px;
+    border-radius: 50px 10px  ;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /*Adicionando uma transição suave para a mudança de cor do botão*/
+    margin-top: 10px;
+    transition: 0.2s;
+}
+
+/*efeito hover no botão de cadastro*/
+.btn-cadastrar:hover{
+    background-color: #000000;
+    transform: scale(1.1);
+    transition: 0.2s;
+    color: #7e0505;
+}
+
+.grupo-campo input:hover{
+    transform:scale(1.1);
+    transition: 0.2s;
+    border-color: #ff0000;
+    border-style: solid;
+    transition: 0.2s;
+}
